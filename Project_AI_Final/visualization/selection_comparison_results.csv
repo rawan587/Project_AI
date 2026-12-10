@@ -1,0 +1,4 @@
+Selection,Best Fitness,Selected Features,Seed,Setup
+Roulette,0.9623663003663004,14,42,"Fixed: two-point crossover, bit-flip mutation, seed 42"
+Tournament,0.9583040293040292,13,42,"Fixed: two-point crossover, bit-flip mutation, seed 42"
+Rank,0.9633663003663004,11,42,"Fixed: two-point crossover, bit-flip mutation, seed 42"

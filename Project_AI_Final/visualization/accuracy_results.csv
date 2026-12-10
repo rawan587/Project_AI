@@ -1,0 +1,3 @@
+Model,Before GA (%),After GA (%)
+KNN,95.61,96.49
+Decision Tree,92.98,91.23
