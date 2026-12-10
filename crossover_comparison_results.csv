@@ -1,0 +1,4 @@
+Crossover,Best Fitness,Selected Features,Seed,Setup
+One-Point,0.9655641025641024,11,42,"Fixed: rank selection, bit-flip mutation, seed 42"
+Two-Point,0.9633663003663004,11,42,"Fixed: rank selection, bit-flip mutation, seed 42"
+Uniform,0.9674285714285715,12,42,"Fixed: rank selection, bit-flip mutation, seed 42"
